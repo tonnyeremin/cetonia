@@ -3,7 +3,7 @@
   "title": "The End of the Season",
   "year": 2026,
   "place": "Písečný vrch, Central Bohemian Uplands",
-  "cover": "photos/barbora-sheeps/anton-eremin-barbora-3.jpg",
+  "cover": "photos/barbora-sheeps/anton-eremin-last-pasture-03.jpg",
   "statement": [
     "I met Barbora at the beginning of the year at one of Prague’s markets, where she was selling her ceramics. Later it turned out that ceramics were only part of her work. Barbora revives traditional crafts: she tans leather and sheepskins and works with wool. This summer she spent several months as a shepherdess, grazing a flock of sheep and goats on the steppe slopes of Písečný vrch, in the southern part of the Central Bohemian Uplands.",
     "This is a place with a very long memory. Písečný vrch is considered one of the most important Palaeolithic sites in Central Europe: people lived on this hill long before farming, and herding itself, appeared. Today it is a nature reserve, and the flock on its slopes continues the bond between people, animals and land that once shaped this landscape.",
@@ -14,43 +14,55 @@
   "steps": [
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-1.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-01.jpg",
       "width": 2400,
       "height": 1602
     },
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-2.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-02.jpg",
       "width": 2400,
       "height": 1602
     },
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-3.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-03.jpg",
       "width": 1602,
       "height": 2400
     },
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-4.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-04.jpg",
       "width": 2400,
       "height": 1602
     },
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-5.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-05.jpg",
       "width": 1602,
       "height": 2400
     },
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-6.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-06.jpg",
       "width": 1602,
       "height": 2400
     },
     {
       "type": "image",
-      "image": "photos/barbora-sheeps/anton-eremin-barbora-7.jpg",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-07.jpg",
+      "width": 1602,
+      "height": 2400
+    },
+    {
+      "type": "image",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-08.jpg",
+      "width": 1602,
+      "height": 2400
+    },
+    {
+      "type": "image",
+      "image": "photos/barbora-sheeps/anton-eremin-last-pasture-09.jpg",
       "width": 1602,
       "height": 2400
     }
